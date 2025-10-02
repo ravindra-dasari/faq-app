@@ -1,0 +1,43 @@
+/* Write your code here. */
+.faq-item {
+  margin-bottom: 16px;
+  border: 2px solid #d7dae6;
+  padding: 20px;
+}
+
+.question-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.question-text {
+  font-family: Roboto;
+  font-size: 18px;
+  color: #52606d;
+  margin: 0;
+}
+
+.toggle-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  outline: none;
+}
+
+.toggle-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.answer-text {
+  font-family: Roboto;
+  font-size: 16px;
+  color: #9aa5b1;
+  margin-top: 12px;
+}
+
+.separator {
+  border: 1px solid #e4e7eb;
+  margin-top: 16px;
+}
